@@ -1,0 +1,251 @@
+/* Reset y estilos base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Google Sans', Roboto, Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #202124;
+}
+
+/* Contenedor principal de ofertas */
+.offers-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.hero-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hero-title span {
+  font-size: 14px;
+  color: #5f6368;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.hero-title h1 {
+  font-size: 52px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+}
+
+/* Barra de información */
+.offers-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #5f6368;
+}
+
+/* Rejilla de productos */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 80px;
+}
+
+.product-card {
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.badge-new {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #e8f0fe;
+  color: #1a73e8;
+  font-size: 12px;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.card-img-container {
+  height: 240px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.card-img-container img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.color-dots {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.product-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.product-description {
+  font-size: 12px;
+  color: #5f6368;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.price-container {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #5f6368;
+  margin-left: 6px;
+  font-size: 14px;
+}
+
+.save-tag {
+  background: #ceead6;
+  color: #0d652d;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 8px;
+  font-weight: 500;
+}
+
+.view-terms {
+  color: #1a73e8;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Botones */
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-blue {
+  background-color: #1a73e8;
+  color: #ffffff;
+}
+
+/* Sección de regalos */
+.gift-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin: 100px;
+}
+
+.gift-text h2 {
+  font-size: 50px;
+  font-weight: 500;
+  margin-bottom: 26px;
+}
+
+.gift-text p {
+  color: #5f6368;
+  font-size: 26px;
+  margin-bottom: 34px;
+}
+
+.gift-text a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+}
+
+.gift-grid img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+/* Rejilla de beneficios */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 60px;
+}
+
+.benefit-card {
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.benefit-icon {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.benefit-card h4 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Adaptabilidad a pantallas pequeñas */
+@media (max-width: 900px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gift-section {
+    grid-template-columns: 1fr;
+  }
+}
